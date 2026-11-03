@@ -5,21 +5,21 @@
 class Anna < Formula
   desc "Anna Static Site Generator"
   homepage "https://github.com/anna-ssg/anna"
-  version "4.0.0-rc-6"
+  version "4.0.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/anna-ssg/anna/releases/download/v4.0.0-rc-6/anna_Darwin_x86_64.tar.gz"
-      sha256 "e1814992d159f89aca544537f8b0d0e34ef8e859046e606c276b90968a33f4f3"
+      url "https://github.com/anna-ssg/anna/releases/download/v4.0.0/anna_Darwin_x86_64.tar.gz"
+      sha256 "b20aa4d43a1c042b0fc20bf72da550a747f6548e7c989ba49df4ac720107bca4"
 
       def install
         bin.install "anna"
       end
     end
     on_arm do
-      url "https://github.com/anna-ssg/anna/releases/download/v4.0.0-rc-6/anna_Darwin_arm64.tar.gz"
-      sha256 "119e1aed45067511465461c2315cc51fa58fe3ea7663cd4668849e12a9331947"
+      url "https://github.com/anna-ssg/anna/releases/download/v4.0.0/anna_Darwin_arm64.tar.gz"
+      sha256 "54ee00da90d1225ecc43dbe60edad270fecfb645507d287868c2b6b997715ef4"
 
       def install
         bin.install "anna"
@@ -30,8 +30,8 @@ class Anna < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/anna-ssg/anna/releases/download/v4.0.0-rc-6/anna_Linux_x86_64.tar.gz"
-        sha256 "b9cf2bc8ed5af318631538d791292419ff4c923261d71bd16f66dc7fa91dc6d2"
+        url "https://github.com/anna-ssg/anna/releases/download/v4.0.0/anna_Linux_x86_64.tar.gz"
+        sha256 "1cddfc932394df7313d59777ec61309f755ae484563a9513f41045f337211b41"
 
         def install
           bin.install "anna"
@@ -40,8 +40,8 @@ class Anna < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/anna-ssg/anna/releases/download/v4.0.0-rc-6/anna_Linux_arm64.tar.gz"
-        sha256 "0187812d409cead5bc2a1e44e1a8952992b4353d9547d578bace4615a118b7e0"
+        url "https://github.com/anna-ssg/anna/releases/download/v4.0.0/anna_Linux_arm64.tar.gz"
+        sha256 "f23fee72e0263f223352edbb4ad9d87a0b287d598183eed51559f6c6501682b1"
 
         def install
           bin.install "anna"
