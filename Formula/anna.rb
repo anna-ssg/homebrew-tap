@@ -5,21 +5,21 @@
 class Anna < Formula
   desc "Anna Static Site Generator"
   homepage "https://github.com/anna-ssg/anna"
-  version "5.0.0-rc-1"
+  version "5.0.0-rc-2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-1/anna_Darwin_x86_64.tar.gz"
-      sha256 "b1af78f77c1d10a89decdf36e05795957f4db664fa25d640e5d1e0249ad689e3"
+      url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-2/anna_Darwin_x86_64.tar.gz"
+      sha256 "f3d8090e75ba0a0665f25eafbe09c80155b301e8df2938be87726a6e1b3284d1"
 
       def install
         bin.install "anna"
       end
     end
     on_arm do
-      url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-1/anna_Darwin_arm64.tar.gz"
-      sha256 "901cb6e06f72114f3321223757069ab3282937e96bdbdf1907fcaa2d2adc1e1d"
+      url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-2/anna_Darwin_arm64.tar.gz"
+      sha256 "14f7ba87a3d9ebc6d0995323774a3c705c1584d8bf78de1d7aa9f30219f62b59"
 
       def install
         bin.install "anna"
@@ -30,8 +30,8 @@ class Anna < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-1/anna_Linux_x86_64.tar.gz"
-        sha256 "43b82774a9a0fa2acc18708bf60c336f463d5bb4475c4d34843ef10eb1e82833"
+        url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-2/anna_Linux_x86_64.tar.gz"
+        sha256 "99eeb77d36d488fb596b8c1d70e0d7b85707eef6dde850988f59a9d5614ac1a3"
 
         def install
           bin.install "anna"
@@ -40,8 +40,8 @@ class Anna < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-1/anna_Linux_arm64.tar.gz"
-        sha256 "43cda7fc2384162e3b4364ca1a555f924a92ebf28c5c44bdf0e936b0ece199b6"
+        url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-2/anna_Linux_arm64.tar.gz"
+        sha256 "9a932694795a342cc824360c1d6709f241459f5e4a5308c3f1b834446b05b757"
 
         def install
           bin.install "anna"
