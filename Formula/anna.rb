@@ -11,7 +11,7 @@ class Anna < Formula
   on_macos do
     on_intel do
       url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-3/anna_Darwin_x86_64.tar.gz"
-      sha256 "cda9a16affab5566bb1ed3a894002f44e5e127eff49577e525ade602e982677a"
+      sha256 "f90006a18e6c68006d75630aea8dbfc76438926a602f7a878c6bcdde8dcfdc19"
 
       def install
         bin.install "anna"
@@ -19,7 +19,7 @@ class Anna < Formula
     end
     on_arm do
       url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-3/anna_Darwin_arm64.tar.gz"
-      sha256 "c820c1ec61ccc7945e6875697e8c179453f204b688c21a6a87858e6de83bfbc6"
+      sha256 "e0e6bb6d709b27926f26088ca28e682d55754fee62eeb57acc1482344585d341"
 
       def install
         bin.install "anna"
@@ -31,7 +31,7 @@ class Anna < Formula
     on_intel do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-3/anna_Linux_x86_64.tar.gz"
-        sha256 "0a8801fdd390dd6d284e326042383afb1dc89ed51d60a4e9681bb5109787de8d"
+        sha256 "ce66157128a37d4559104a1629aa312b57cffd4f7ce83f93da11321bd1291d23"
 
         def install
           bin.install "anna"
@@ -41,7 +41,7 @@ class Anna < Formula
     on_arm do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/anna-ssg/anna/releases/download/v5.0.0-rc-3/anna_Linux_arm64.tar.gz"
-        sha256 "ee7fa36bd9a2e0ea1524f82b55ee7bb8b4640381e9c20485fce459e55dec26ea"
+        sha256 "8dd756af2b9f8115c8bc8a081ccd0edc5a4f7d15c1063baebff99e840964f15d"
 
         def install
           bin.install "anna"
